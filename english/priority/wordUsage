@@ -160,6 +160,8 @@ enforce/enforcing           强制执行,强制生效 v
 mandatory               强制的 adj(法律,公司政策,行业标准要求)
 compulsory/compulsively     /kəmˈpʌlsəri/       强制性的 adj/adv(内部规则,规章制度要求)
 force (upon)/forcible/forcibly      暴力 n/强行,强迫,强制地 v/adj/adv/强加 v(物理力量,暴力手段)
+Mandatory
+Optional
 
 obstacle/friction(block v/n)                障碍,阻碍,困难/阻碍,摩擦阻力,繁琐卡点 n
 unblock (delivery)            解决,扫清阻碍,解除阻塞,解锁 v/扫清交付卡点
@@ -177,30 +179,11 @@ When will this be ready for UAT     什么时候准备好进入UAT
 how long will u need to get this done         你要多久做完这个？
 when do we target to get this ready             我们预计啥时候能准备好这个
 
-remind sb of sth/doing          提醒某人sth
-remind sb to do sth             提醒sb做sth
-remember/don't forget/kind(gentle/a warm) reminder to      记得做sth
-i can't remember very well either           我也记不太清楚了
-remember doing/to do            记得 已经做过sth/要做sth
-plz be reminded that     特此提醒...
-remember to wear more clothes, don't catch a cold       记得多穿点衣服,别感冒了
-(kind) remember/reminder to add the piece of code in the end        温馨提示: 记得在最后添加这段代码
-i remember that someone asked me to change the return format last time      我记得上次有人让我改返回的格式
-don't remind me             不要提了
-
 prematurely     /ˌpriːməˈtʃʊrli/        过早地 adv
 ahead (of time/schedule)       在前面的,提前的 adj/adv
 advance/advanced             使前进 v/前进 n/先进的,高级的,进阶的,晚期的 adj
 beforehand/(2 months) in advance   /bɪˈfɔːrhænd/   事先,提前 adj,adv/提前地 adv/提前2个月
 provide advance notice/give u a heads-up     提前下发通知,预先告知/提前告知,预先提醒
-
-that better/(in order) to better do sth   更好地/为了更好的...
-had better/u'd better (see)    最好 adv/你最好看看
-u'd better do sth/(it's) better to do     最好/更好做sth
-i feel much better today.   我今天感觉好多了
-things are much better now   现在情况好多了
-let's get better together                           让我们一起变得更优秀
-we can do better                        我们可以做得更好
 
 data (integrity) in transition/transmission   /ɪnˈteɡrəti/    完整性 n/切换过渡阶段/传输
 traceability/retrospective        /ˌtreɪsəˈbɪləti/            可追溯性 n/追溯性,回顾的 adj
@@ -528,10 +511,6 @@ The field is optional, (i.e.,) you can leave it blank       that is (to say) 也
 We support multiple regions, (e.g.,) Singapore, Japan     for example 举例/支持多个区域,例如新加坡,日本等等
 The dashboard shows metrics: latency, TPS, error rate, etc.         展示指标：延迟,TPS,错误率等
 
-at (exactly) that moment, (the API started throwing timeout errors)         (恰恰)就在那一刻/API开始抛超时错误
-meanwhile/at the same time/simultaneously        与此同时 adv/同时/同时 adv(正式)
-parallelly/(in) parallel       /ɪn ˈpærəlel/     平行的,并行的,与此同时 adj/adv
-
 
 (make the code) compatible/compatibility       兼容的 adj/兼容性 n/使代码兼容
 adjust/modify the code (for/to ensure) compatibility/fit        调整代码做兼容,匹配
@@ -594,6 +573,11 @@ the other day                   几天前
 is intended to      旨在,用于
 aim/aimed to(at doing)      /eɪm/       旨在,瞄准 v/目标 n
 be meant to do/be       表达设计初衷,本来用途/本意是,旨在,设计用来
+aim
+target
+be intended to do 固定搭配，旨在
+intend/(if) intended/intentionally/plan/intent    /ɪnˈtendɪd/     打算,想要 v/故意的,有意的 adj/adv/如果是有意,故意/意图,目的 n
+plan/intend/would like to           计划/打算,想要 v
 
 left a note/remark in my (calendar)       /ˈkælɪndər/     在日历里添加了备注
 on ur calendar            你的日程
@@ -772,6 +756,13 @@ govern/governed/governing/(access) governance    /ˈɡʌvərn/ /ˈɡʌvənɪŋ/ 
 Can/Can't we find out what's going on
 they are finding out        他们正在排查问题
 we'll (find out) after the call     查明,弄清楚,确认 v/会后确认
+clarify     澄清,厘清 v
+Figure out
+figure/work (out)       /ˈfɪɡjə raʊt/       数字,身材 n/弄清楚,弄明白/解决,制定 v
+learn v. 弄清楚,了解
+Figure out
+find out 找到/弄清楚
+Figure out
 find        查收,发觉 v
 find out more (about)       了解更多
 find            找到
@@ -867,9 +858,6 @@ rate limiting
 rate-limiting solution
 Rate limiting has been added to the code, but this will also lead to slower execution
 
-Good to have
-Better to have
-
 Higher concurrency
 (Max/query) concurrency/frequency       /kənˈkɜːrənsi/        并发,并发性 n/查询并发数/出现次数,频繁,频率
 
@@ -947,6 +935,10 @@ be responsible to/for backend     /rɪˈspɑːnsəb(ə)l/       负责n
 i (take/am in) charge of backend        我负责n
 who is the person in charge of the project?
 go‑to person这块的主要对接人,找他就对的负责人
+be responsible for 负责
+I'm in charge of something.
+I take responsibility for
+Action owner        负责人
 
 approximately
 about
@@ -1005,14 +997,6 @@ capture/captured actions        体现,采集,捕获,截取 v/记录下来的行
 
 shift       调整,更改 v
 ask (for)
-look into               调查,研究,朝...里面看
-
-go over     快速过一遍,梳理讨论
-run through             梳理,过一遍
-go/work/walk through/walkthrough            过一遍/解决/完整讲解,分步演示v/n
-walk sb through sth/Could u walk me through the catalogue     能否带我梳理一遍
-let's go through tickets first              我们先处理一下票务的事
-we've completed the work through/have gone thru all the tickets     已经完成了walkthrough
 
 oops/my goodness        /ʊps/        哎哟,啊呀,糟糕/我的天
 jesus/my god/damn it       天哪/我的天/该死(脏话,熟人)
@@ -1070,6 +1054,7 @@ AI tuning               AI调优
 omit unnecessary columns/ignore     /əˈmɪt/         省去,遗漏 v
 neglect/overlook/ignore      /nɪˈɡlekt/      无意,疏忽/有意 v
 disregard/ignore           忽略,不予采纳 v
+if I missed anything
 
 stop-gap            临时过渡方案,权宜之计
 need to find a long-term solution                我们需要找一个长期的解决方案
@@ -1114,14 +1099,6 @@ Constant        不断的
 always/constantly        xxx/总是,经常地,不断地
 always/keep/kept (failed)
 
-work properly   正常运行
-is working
-work well
-work fine
-work well/fine
-working/available
-fully stable
-
 snippet n.【研发高频】代码片段,报文片段
 snippet             片段,报文/文本摘录
 snippet     /ˈsnɪpɪt/         小片,片断	 n
@@ -1154,9 +1131,6 @@ found
 discover/discovery/retrieve/identify/found     发现,探索 v,n/检索 v/认出,识别 v/找到 v
 did you spot/find/identify/spotted any issues       /spɑːt/     发现问题
 
-simultaneous adj. 同时的,并发的
-parallel adj. 并行的
-
 in sequence         串行,按顺序执行
 In parallel
 Concurrent
@@ -1186,5 +1160,87 @@ besides/in addition to      + prep/此外,而且 adv
 except              - prep 排除
 apart from          +/-(靠语境判断)
 unless          除非 conj/除...之外 prep
+
+How's it going     最近咋样？/还好吗
+what are u doing                                  你在干什么
+how are u doing today/recently          你 今天/最近 过得怎么样？
+
+navigate/(enhanced) navigation      /ˈnævɪɡeɪt/ 导航 v/n/优化后的导航交互
+(why/how) did u (navigate to/land on) that page?         您是如何访问(到达)那个页面的？
+navigate through the page 浏览/操作页面
+navigate        浏览？？？
+
+Just a reminder
+remind sb of sth/doing          提醒某人sth
+remind sb to do sth             提醒sb做sth
+remember/don't forget/kind(gentle/a warm) reminder to      记得做sth
+the email serves as a reminder/sth serves as ...   /sɜːrv/   本邮件特此提醒/某物充当,用作
+i can't remember very well either           我也记不太清楚了
+remember doing/to do            记得 已经做过sth/要做sth
+plz be reminded that     特此提醒...
+remember to wear more clothes, don't catch a cold       记得多穿点衣服,别感冒了
+(kind) remember/reminder to add the piece of code in the end        温馨提示: 记得在最后添加这段代码
+i remember that someone asked me to change the return format last time      我记得上次有人让我改返回的格式
+don't remind me             不要提了
+
+need to reserve/allocate (2 hours/a maintenance window) for prod release     预留,保留,预定 v/需要为生产集成预留一个维护窗口
+reserve for 预留给……
+allow some time 留出一些时间
+reserve     预留
+
+would it be better to do sth1, or should sth2
+that better/(in order) to better do sth   更好地/为了更好的...
+had better/u'd better (see)    最好 adv/你最好看看
+u'd better do sth/(it's) better to do     最好/更好做sth
+i feel much better today.   我今天感觉好多了
+things are much better now   现在情况好多了
+let's get better together                           让我们一起变得更优秀
+we can do better                        我们可以做得更好
+Good to have
+Better to have
+Better to something
+Something would be best
+
+look into 排查、调查
+look into       调研,处理,核查
+look into               调查,研究,朝...里面看
+check
+could you please help look into this
+i'm looking into this right now/currently handling this     我现在正在处理/排查这个
+let me see/have a look          让我看看
+can/could i take a look         我能看一下吗
+
+sync the progress 同步进展
+sync on progress
+go through
+go over     快速过一遍,梳理讨论
+run through             梳理,过一遍
+go/work/walk through/walkthrough            过一遍/解决/完整讲解,分步演示v/n
+walk sb through sth/Could u walk me through the catalogue     能否带我梳理一遍
+let's go through tickets first              我们先处理一下票务的事
+we've completed the work through/have gone thru all the tickets     已经完成了walkthrough
+
+escalate sth to sb 把某事上报给某人
+escalate the kind of issue (only when urgent)    仅在紧急情况下
+put back on 退回给
+escalate back to 退回给
+escalate/escalation                 上报,升级 v
+
+progression n. 推进,进展
+progress towards sth        朝sth推进
+push forward        推进
+I will be happy to push for you我可以帮你去推进
+run this together           一起推进这件事
+that needs to happen 需要落地,必须推进
+please proceed请继续推进
+Please go ahead.
+continue working on 继续推进
+keep working on         继续推进
+move forward 推进
+
+
+
+
+
 
 

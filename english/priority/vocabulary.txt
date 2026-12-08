@@ -33,7 +33,6 @@ fine-tune           精细调优 n/精细地,细微的 adj/调校,调整,调节 
 development         制定,完善,构建 n
 progressive rollout         逐步部署,分阶段上线部署
 weekly          每周,每星期 adv
-driven by n     被n驱动,主导,制约
 value                           价值,价值观 n
 close down           收尾,完成 v
 datapoint           数据点 n
@@ -61,7 +60,6 @@ during the maintenance window           维护窗口期间
 powered by          由...开发/运营/提供技术支持/提供动力/驱动
 flood       泛滥 n
 natural person              自然人 n
-distribute/distribution/distributed locks          分发,分配 v/n    分布式锁 n
 data ingestion          数据接入,摄取 n
 (work) handover item/content/object            工作交接/交接项,内容,对象 n
 user base           用户群
@@ -87,7 +85,6 @@ in use      在使用中 adv
 count           计数 v
 collect     收集 v
 frequent/frequently(often)          经常地,频繁地 adj/adv
-anyway          总之,反正
 multimodal model     多模态(模型)
 mix (a with b)             混合 v/n/把a和b混合
 by cob today        close of business   今日下班前
@@ -133,7 +130,6 @@ disclose (to)/disclosure       透露,公开 v/n/透露给sb
 intercept/intercepted/interception       拦截 v/n
 independence/independent/independently/dependent      独立 n/adj/adv
 be (dependent) on/independence       依赖的,依靠的 adj/sth依赖.../独立
-escalate/escalation                 上报,升级 v
 challenge                       质问,质疑,挑战 v/n
 intelligent/actionable (intelligence) platform     聪明的,智能的 adj/智力,智能 n/可落地智能平台
 analyze/analytics                       分析 v/n
@@ -166,7 +162,6 @@ P0          最高优先级故障,任务(P0 > P1 > P2 > P3)
 when prompted       当提示的时候
 vector store        向量存储
 (request) payload         有效负载 n/请求负载,请求体
-initial evaluation      初步评估
 with immediate effect           立即生效
 criminal (records)        犯法的,犯罪的 adj/罪犯 n/犯罪记录
 versioning rules            版本控制规则
@@ -206,7 +201,6 @@ rework/work overtime/final bit of work     返工 v,n/加班/收尾工作 n
 (newly generated) artifact        工件 n/新生成的工件
 AI/model‑generated reasoning summary       模型生成推理摘要
 go/went/gone        /went/
-while       当..的时候,当..同时,然而,虽然..但是..
 fright/frighted/frighting/frighten/frightened/frightening      使惊恐 v/惊骇,恐怖 n/使惊吓,使惊恐 v
 east/south/west/north       /iːst/ /saʊθ/ /west/ /nɔːrθ/        东,南,西,北
 later (stage/production access)     后续阶段/后续生产环境访问权限

@@ -28,7 +28,7 @@ courage                 勇气 n
 encourage/encouragement                   鼓励 v/n
 
 expect/expectation/expectantly                      v/n/期望地,期待地 adv
-unexpected/unexpectedly                             出乎意料地,意外地 adj/adv
+unexpected/unexpectedly                             出乎意料地,意外地,异常地 adj/adv
 
 useful/usefully/usefulness          有用的 adj/adv/n
 useless/uselessly/uselessness       无用的 adj/adv/n
@@ -116,10 +116,6 @@ strength                                体力,力量,长处,优势 n
 
 abundant/abundantly                            丰富的,大量地 adj/adv
 abandon/abandoned/abandonment                   抛弃,遗弃 v
-
-satisfy                         使满意,使满足 v
-satisfying/satisfactory                      令人满意的,合适的 adj
-satisfaction                    满意,满足,满意度 n
 
 involve                 涉及 v
 innovation                 创新 n

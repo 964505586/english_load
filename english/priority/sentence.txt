@@ -15,7 +15,6 @@ we'll (crack it/get it sorted)          我们会攻克,搞定这个问题/我�
 you (mustn’t/don't have to) do that now       你不用现在做/现在不能这么做
 all right, let's look at this one       好,我们来看下这个
 This leaves me uncertain/Now I’m not so sure     这样我就存疑了/我现在不太确定了
-can/could i take a look         我能看一下吗
 my (turn/move) to go to another meeting/It’s time for my next meeting       我该去开下一个会了
 I might have missed that        我可能漏看了
 [Would this (make sense/be acceptable)]/Is this okay        这可以接受吗
@@ -74,7 +73,6 @@ are u online/there               你在吗
 it's just so so                一般般,马马虎虎
 what a coincidence             真巧
 what a great/fantastic idea          多棒的主意啊
-(why/how) did u (navigate to/land on) that page?         您是如何访问(到达)那个页面的？
 this is (just/simply) my personal (perspective/view/retrospective)            观点,看法 n/回顾的 adj/这仅仅是我个人的看法
 u need to update the uk schema to align(be consistent) with hk            您需要更新uk schema以使其与hk保持一致
 look/sounds like ur situation is (different/not same) from mine                看起来/听起来您的情况与我的情况不同
@@ -130,7 +128,6 @@ there are 2 potential solutions i've thought of for the issue     我想到的�
 at 17:00 hours
 i'm a java developer, since there isn't much java work in our team for now, i sometimes also take on big data tasks       我是java开发,但我们团队目前没有太多java的工作,所以我有时也会做一些大数据相关的任务
 at a time       一次
-if program works well(as expected)/all tests pass      如果逻辑运行正常
 has ur part of the change been released/deployed to prod env ?       你的那部分发布到生产环境了吗？
 plz give me a bit/little more time           请再多给我点时间
 just use the data as input                用这数据作为输入
@@ -256,7 +253,6 @@ let me add/park an agenda item for the call tmr         把这个议题 加到/�
 multiple staff's requests within a single submission        一个提交中多个人请求
 if any of ur tickets is (in either of these columns)          如果你任何一张票/在这两列中的任意一列里
 if doing sth needed(using an alternative solution needed)       如果需要替代方案
-escalate the kind of issue (only when urgent)    仅在紧急情况下
 主句 with n doing/without doing sth     跟着,某人做某事,拆分主次/不做sth
 u'll leave knowing when python are the right tool     你离开时会清楚,会掌握判断java和用python的正确时机
 u'll (leave/walk away) with a finalized plan after sync     最终得到,收获 v/同步会后,你们将拿到一份定稿方案
@@ -319,7 +315,6 @@ as it's in an unconfirmed state, let's use this to push back    该事项处于�
 this will be more from IT side and code/api level       这将更多来自IT方面以及代码,接口层面
 the (local DB/2 datasets) is out of sync with production        本地数据库和生产环境不同步
 (that's the question that Jack and I discussed) the other day       前些天,前几天
-(let's hold off on the migration and do it) some other day    改天/先暂缓这次迁移,改天再实施
 sync up on sth/just sync up (with sb) on the status of the migration       同步/只是同步一下状态
 there may be a misalignment/inconsistent in the config      不一致 n/可能存在不一致
 how (do u/are we) thinking about (the anonymization step/getting data)        我们打算怎么考虑(匿名化,获取数据)
@@ -355,7 +350,6 @@ can't start release until getting the sign-off/go-ahead     拿到许可才能�
 The docs should (explicitly state) the risk impact        明确说明/文档应该明确说明风险影响
 need to plan prd release (at least 2 weeks in advance) for BA review        至少提前2周规划release
 plz plan/schedule ur release dates accordingly once the requirement confirmed    请据此规划版本上线日期
-need to reserve/allocate (2 hours/a maintenance window) for prod release     预留,保留,预定 v/需要为生产集成预留一个维护窗口
 the addition (will be logged for audit/requires governance approval)       增加,添加 n/这新增需要治理团队审批/本次新增会记入审计日志
 plz raise a request for DL addition using your team DL (not individual accounts)       请使用团队DL发起DL新增申请(不要使用个人账号)
 (being on the DL) ensures you get all updates       在该通讯组内可以确保你收到所有通知
@@ -420,7 +414,6 @@ need to (secure the data against loss)            需要保护数据,防止数�
 There is some rework required       有部分内容需要返工
 Please quote the original ticket number         请引用原始工单号
 If the old secret is being used right now           现在进行被动/如果秘钥现在正在被使用
-It works perfectly as expected          运行完美,一切正常,效果非常好
 Please use the (official name) in the ticket        工单里面请使用官方正式名称
 It [takes (around) 2 hours to run] the query       运行大约耗时2小时
 We create one for (per/each) data source            为每一个数据源单独创建一个
