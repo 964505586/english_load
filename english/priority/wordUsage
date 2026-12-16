@@ -28,10 +28,19 @@ tons of/piles of n                 大量的/大量的,一大堆
 few/little                      否定: 几乎没有 cn/un
 a few/little               肯定: 有一点,少数几个 cn/un
 plenty      富裕,充裕 n
+multiple times 多次
+multiple    /ˈmʌltɪp(ə)l/       多个的,多种的 adj
+several
+a few
+Several
+a couple of 几个
+Several
 
 (as a) priority/on (top) priority              优先的 adj/优先,优先权 n/最高优先级
 deprioritize/prioritize(fast-track) this      /praɪˈɒrətaɪz/     降低优先级别/优先处理sth,放在优先位置 v/加速推进 v
 Prod issues always need to be prioritized       需要优先处理这个生产问题
+priority/priorities     优先级
+list out the priorities
 
 safe/safety     安全的 adj/安全 n
 secure/security     |sɪˈkjʊərəti|       安全的 adj/安全 n
@@ -223,6 +232,16 @@ would like to understand
 i wonder 句子(if/疑问词)                 想知道(随口)
 i'm (just) wondering 句子(how come 句子)         我现在在想/怎么会,为什么会...
 i've been wondering 句子               我一直在想(从过去到现在)
+just to confirm 先确认一下
+just asking/wondering       只是问问/就是想知道
+May i know
+the progress looks good / is going well.
+How is it going         进度/近况如何？
+Where are we at now     当前进度如何
+How’s sth going?            进展如何
+How's it going     最近咋样？/还好吗
+what are u doing            你在干什么
+how are u doing today/recently      你 今天/最近 过得怎么样？
 
 my backend won't start. see if ur local can connect to Pre-Prod env & run normally?
 can ur local connect to Pre-Prod env & start the project ? see if same issue     你项目能启动么
@@ -237,6 +256,8 @@ plz expect delays in responding to ur queries              请谅解,回复您�
 it will cause a delay in our delivery              这会导致我们的交付时间推迟
 it will delay our delivery if we can't resolve this today             如果我们今天不能解决这个问题,那么我们的交付将会被推迟
 this may cause a slight delay in our delivery. but we are working on a solution     这可能导致我们交付稍有延迟.不过我们正在寻找办法
+It's critical for our on time delivery
+key/critical
 
 call‑off    子订单,分合同
 (parent/child) chunk       文本块,分片 n/父块,子块
@@ -541,6 +562,11 @@ influence       潜移默化
 affect/effect/affected          v/n/受影响的 adj
 have an effect/influence on sb/sth                  对...有影响
 
+progression n. 推进,进展
+progress towards sth        朝sth推进
+push forward        推进
+progress v./n. 推进,继续
+progressive rollout         逐步部署,分阶段上线部署
 The migration is (progressing/progress) as expected        推进,进展 v/迁移按预期推进
 promote/drive/push (system expansion)     推进,促进 v/系统扩容
 could u plz help push the matter        帮忙推动这事xxxxxxxx
@@ -551,6 +577,10 @@ u will (never/no longer) get            不再 abv
 the legacy API (is no longer supported)      旧版API不再提供支持
 It (is no longer merely) a technical issue      不再仅仅只是一个性能问题
 not Anymore
+no longer use 不再使用
+no longer 不再
+No longer require sth
+sth that are no longer required不再需要的sth
 
 Hardly to say中式？
 difficult to
@@ -611,9 +641,6 @@ hit
 meet
 run into issues 遇到问题
 
-concurrent requests         并发的/并发请求
-throttling          限流,节流
-a throttling to queue llm request @ 4 concurrent max
 
 we are requesting gemini-3.5 as well as existing gpt5.1     翻译？
 as well as      以及,同时
@@ -1131,10 +1158,26 @@ found
 discover/discovery/retrieve/identify/found     发现,探索 v,n/检索 v/认出,识别 v/找到 v
 did you spot/find/identify/spotted any issues       /spɑːt/     发现问题
 
+on/when/while/during            同时,然而,当...时候
+while/and       同时
+while       当..的时候,当..同时,然而,虽然..但是..
+simultaneous adj. 同时的,并发的
+parallel/simultaneous           并行的/xxxxx
+at (exactly) that moment, (the API started throwing timeout errors)         (恰恰)就在那一刻/API开始抛超时错误
+meanwhile/at the same time/simultaneously        与此同时 adv/同时/同时 adv(正式)
+parallelly/(in) parallel       /ɪn ˈpærəlel/     平行的,并行的,与此同时 adj/adv
 in sequence         串行,按顺序执行
 In parallel
 Concurrent
-In parallel
+parallel requests 并行请求
+Concurrent request
+Concurrence
+sequentially
+in parallel
+throttling          限流,节流
+a throttling to queue llm request @ 4 concurrent max
+concurrent requests         并发的/并发请求
+concurrent requests 并发请求
 
 come through 呈现,显示出来
 showcase        展示,演示
@@ -1160,10 +1203,6 @@ besides/in addition to      + prep/此外,而且 adv
 except              - prep 排除
 apart from          +/-(靠语境判断)
 unless          除非 conj/除...之外 prep
-
-How's it going     最近咋样？/还好吗
-what are u doing                                  你在干什么
-how are u doing today/recently          你 今天/最近 过得怎么样？
 
 navigate/(enhanced) navigation      /ˈnævɪɡeɪt/ 导航 v/n/优化后的导航交互
 (why/how) did u (navigate to/land on) that page?         您是如何访问(到达)那个页面的？
@@ -1201,7 +1240,7 @@ Better to have
 Better to something
 Something would be best
 
-look into 排查、调查
+look into 排查,调查
 look into       调研,处理,核查
 look into               调查,研究,朝...里面看
 check
@@ -1226,9 +1265,6 @@ put back on 退回给
 escalate back to 退回给
 escalate/escalation                 上报,升级 v
 
-progression n. 推进,进展
-progress towards sth        朝sth推进
-push forward        推进
 I will be happy to push for you我可以帮你去推进
 run this together           一起推进这件事
 that needs to happen 需要落地,必须推进
@@ -1238,9 +1274,33 @@ continue working on 继续推进
 keep working on         继续推进
 move forward 推进
 
+live updating       实时更新/同步
+live sync 实时同步
+in Real time
+sync up 同步
+sync A into B：把A同步至B
 
+hold (on)/held         举行,保存/等一下,坚持住
+held in 存储于
+hold off
+hold on sth         暂停,暂缓
+hold off on
+(let's hold off on the migration and do it) some other day    改天/先暂缓这次迁移,改天再实施
+(the meeting) held every Tuesday and Thursday 每周二,周四举行
 
+be pressed to 被催促,面临压力
+We are under pressure to do
+be under pressure to do 有压力做
+press on sb 找某人推进,催促某人跟进
+More pressure now       这下压力更大了
+stress/stressful/emphasize        强调,着重,使受压力 v/压力 n/紧张的,压力大的 adj
 
+frame v. 组织,拟定
+frame the answer 拟定答复
+supposed/proposed       拟定的 adj
+proposed        拟定的,提议的
+intended        预期的,计划的
+expected
 
 
 

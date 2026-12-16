@@ -31,7 +31,6 @@ comment     评估 v
 as of 2026/6/12     截至指定日期
 fine-tune           精细调优 n/精细地,细微的 adj/调校,调整,调节 v
 development         制定,完善,构建 n
-progressive rollout         逐步部署,分阶段上线部署
 weekly          每周,每星期 adv
 value                           价值,价值观 n
 close down           收尾,完成 v
@@ -190,7 +189,6 @@ callback (url/endpoint)        回调 n/回调地址
 outsourcing determination       外包,外购 n/外包判定
 ready-to-use (utilities)      随时可用的 adj/开箱即用工具,立即可用工具集
 single (source of truth)      单一的,单个的 adj/唯一可信数据源(SSOT)
-hold (on)/held         举行,保存/等一下,坚持住
 a set of column/row(column) filter        一组列/行,列筛选器
 inbox/outbox        收件箱/发件箱
 correct/corrective (action)/correctly       纠错 v/纠正的,矫正的 adj/整改措施/正确地 adv
@@ -227,7 +225,6 @@ current transaction/transactional consistency       当前事务/事务一致性
 conditional approval            有条件审批(先放行,后续补齐材料)
 the wrapper code (standardizes requests to the LLM)      封装代码,包装层代码(统一对大模型的请求格式)
 (What's) further destination      更远地目标
-supposed/proposed       拟定的 adj
 
 
 

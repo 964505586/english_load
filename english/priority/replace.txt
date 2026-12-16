@@ -61,7 +61,6 @@ mention(say) ... in your ticket      提到,谈到 v
 lead/led to n(cause)                           导致
 perhaps/maybe
 mistake/incorrect/wrong/by mistake        错误的 adj/adv
-on/when/while/during            同时,然而,当...时候
 really/pretty/quite/super   (very/so)
 faced/reported/raised/encountered
 formula(algorithm)                     公式 n

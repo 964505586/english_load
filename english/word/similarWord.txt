@@ -75,7 +75,6 @@ cut across          横穿,穿过
 
 called    calls        calling
 call in    召集
-call out    叫喊
 call off    取消
 call on    visit sb
 call at    visit sw
