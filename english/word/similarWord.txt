@@ -20,8 +20,10 @@ to be honest/frank/exact (with sb), ...     老实说,坦白讲,精确地说/跟
 
 include/inclusive/inclusion                 包含 v/adj/n
 exclude                         不包括 vt
-exclusive/exclusively           独有的,专用的 adj/adv
 exclusion                       排斥 n
+exclusive/exclusively           独有的,专用的 adj/adv
+proprietary专有的
+dedicated/proprietary   /ˈdedɪkeɪtɪd/ /prəˈpraɪət(ə)ri/     专用的,专属的 adj/专有的,所有的,私有的,闭源的 adj
 
 discourage              使泄气,使灰心 v
 courage                 勇气 n
@@ -160,7 +162,6 @@ stick/stuck                     粘,贴 v
 strict/strictly                        严格地,严厉地
 strike/struck/stricken              打,撞 v       罢工 n
 
-at a striking speed         以惊人的速度
 at first                                首先
 at half cost/price                      半价
 at heart                                在内心,本质上

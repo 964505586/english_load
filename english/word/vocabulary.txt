@@ -17,7 +17,6 @@ article 文章
 asset                           资产 n
 atmosphere                              气氛,情调,感染力,大气层
 attack                                  攻击 v
-automatic/automatically             自动的 adj/adv
 backward/backwards                      向后的 adj/adv
 bad luck                                        厄运
 bad/worse/worst                             坏的/更坏的/最坏的
@@ -126,7 +125,6 @@ fine                            令人满意的 adj/罚款 v/n
 fire-proof                      防火的
 firm                            稳固的,严厉的,坚硬的 adj
 firstly                         首先,第一
-fixed                           固定的 adj
 flaunt                          炫耀 n/vt/vi
 flinch                      退缩
 floor                       地板,地面 n
@@ -290,7 +288,6 @@ regret                      n 后悔(做了的),遗憾(未做的)
 relationship        关系 n
 relative                                亲戚 n/相对的,相比较而言的 adj
 relax    v 放松
-release/unlock             释放 v/n
 research                    研究 n/v
 reset                           调整,重新设置 v/n
 reward/rewarding                      奖励 n/v 值得的,有意义的 adj

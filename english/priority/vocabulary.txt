@@ -26,10 +26,8 @@ lead time           任务耗时,处理时长 n
 implement           落地,部署 n/实现 v
 language        专业术语 n
 round/can we ask Jack to perform the final round of check (on this)     一轮,一遍 n/我们可以请Jack做最后一轮检查吗
-shortly                             不久,很快 adv
 comment     评估 v
 as of 2026/6/12     截至指定日期
-fine-tune           精细调优 n/精细地,细微的 adj/调校,调整,调节 v
 development         制定,完善,构建 n
 weekly          每周,每星期 adv
 value                           价值,价值观 n
@@ -50,7 +48,6 @@ rolling restart     滚动重启 n
 (improving) context/contextual      /kənˈtekstʃuəl/     优化上下文/场景相关的,上下文的 adj
 disconnected            割裂的,零散的 adj
 session         课程场次,会议 n
-specify/specified/specification/specific/specifically       指定 v/规定,指定的 adj/规格说明 n/明确的,具体的地,特定的,特意的 adj/adv
 onboarding          接入,上线 v
 upcoming                即将来临的 adj
 usage-based billing model       按使用量的计费模式
@@ -222,7 +219,6 @@ admin assessor access       评估员,评审员
 Ideally/In an ideal scenario        理想情况下
 playground/model garden        模型调试沙盒,试验台/模型广场,模型集市
 current transaction/transactional consistency       当前事务/事务一致性
-conditional approval            有条件审批(先放行,后续补齐材料)
 the wrapper code (standardizes requests to the LLM)      封装代码,包装层代码(统一对大模型的请求格式)
 (What's) further destination      更远地目标
 

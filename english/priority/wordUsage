@@ -94,6 +94,7 @@ have u done       你到现在做完了吗,强调结果
 have u ever done sth       你以前做过xxx嘛
 
 sign in/up      登录 v/注册
+log in / log on 登录
 login/sign in/signing       /saɪn ɪn/ /ˈsaɪnɪŋ/       登录 v/签署,签字
 log off/out(sign out)    /lɔːɡ aʊt/ /saɪn aʊt/        登出,退出 v
 register/registration/sign up        /ˈredʒɪstə(r)/ /saɪn ʌp/      注册,登记 v/n/注册,报名 v
@@ -131,6 +132,7 @@ align (on) sth      多方就某事拉齐认知
 build                   物理建筑的建造
 establish               正式场合,强调权威性的确立
 set up/config           搭建,安装(组织,机构或系统的建立)/配置,设置
+install
 
 after a time/while/period of time      一段时间后
 in a short/long time/period      在一段短/长时间内
@@ -178,6 +180,9 @@ unblock (delivery)            解决,扫清阻碍,解除阻塞,解锁 v/扫清�
 hindrance/hinderance        /ˈhɪndrəns/     阻碍,妨碍 n
 get stuck 卡住,阻塞
 Block
+challenges or blockers
+The only potential blocker we see is
+potential blocker 潜在阻塞项；   ============
 
 what's more, ...     而且,此外
 moreover/in addition/btw/besides/furthermore            另外,此外 adv
@@ -225,6 +230,10 @@ to (ensure) no communication gap     确保,保证 v
 make sure of/to/that        确保...
 guarantee       /ˌɡærənˈtiː/        确保,保证 v/n
 (quality) assurance/assure          保证 n/v/质量保证
+guarantee v. 保证
+commit to
+i guarantee i'll never do such things                 我保证我永远不会做这样的事
+We can’t guarantee/promise that         无法保证
 (commit/committed) to doing/(make a) promise/commitment       /kəˈmɪtmənt/      承诺 v/v,n/承诺做某事/承诺,保证 n
 
 may i know
@@ -509,6 +518,9 @@ commit on sth       敲定,承诺确认某事
 finalize/finalized (the design)      最终确定,敲定,完成 v/敲定方案
 let's work out the (detailed) timeline      制定出时间计划,敲定时间线
 (The timeline is more or less) set        确定的,敲定的,既定的 adj/大致已定,基本确定
+set a date          定日期
+nail down a date            敲定日期
+lock in a date 敲定日期
 
 no matter (what/who/whether) the test passes, we need to log it
 whatever (the outcome is/n), we need to document it/take whatever data you need        无论什么/取你要的任何数据
@@ -608,6 +620,11 @@ target
 be intended to do 固定搭配，旨在
 intend/(if) intended/intentionally/plan/intent    /ɪnˈtendɪd/     打算,想要 v/故意的,有意的 adj/adv/如果是有意,故意/意图,目的 n
 plan/intend/would like to           计划/打算,想要 v
+be looking to ：打算,计划
+intend？？？
+look to do sth｜固定职场短语：打算、希望（着手做某事）
+intend
+intend to do 打算、计划做
 
 left a note/remark in my (calendar)       /ˈkælɪndər/     在日历里添加了备注
 on ur calendar            你的日程
@@ -633,6 +650,11 @@ main focus will be sth1 First followed by sth2
 (but/however,/tho(though) 放句尾)/(so/therefore,/hence 只接n)/(as/since/because)/(or/alternatively)      但/所以,因此
 consequently                因此,结果 adv
 thus            因此,这样 adv
+as a result 因此
+Consequently        因此
+hence 因此
+However
+so
 
 I'm experiencing
 I encountered       遭遇,偶遇,邂逅 n/v
@@ -957,7 +979,6 @@ accountable risk owner      责任风险负责人
 own/(responsible) owner         负责
 own the project
 champion        项目负责人,冠军 n
-PIC             Person In Charge 负责人
 be responsible to/for backend     /rɪˈspɑːnsəb(ə)l/       负责n
 i (take/am in) charge of backend        我负责n
 who is the person in charge of the project?
@@ -966,6 +987,7 @@ be responsible for 负责
 I'm in charge of something.
 I take responsibility for
 Action owner        负责人
+PIC             Person In Charge 负责人
 
 approximately
 about
@@ -977,7 +999,6 @@ it's so blurry to me
 
 require
 ask
-groups required         所需的
 
 data bit
 data part       数据部分
@@ -1007,12 +1028,6 @@ permit/permitted to         批准,许可 v/n/被允许,有权限
 (express) license          执照,许可证 n/许可,特许 v/正式书面授权
 unauthorized resources      未授权资源
 licensed software       授权软件
-
-On the basis of     基于……
-based on
-based on that       改
-On the basis of our meeting ytd
-as per/according to/based on/as for (me)        按照/根据/基于n/至于/对我来说
 
 help with       帮助改善,缓解
 ease
@@ -1057,6 +1072,9 @@ collaborate on projects         项目协作
 
 in the first/second iteration(for loop)         循环/在第一次循环中
 within a loop       在循环中
+dead loop       死循环
+infinite loop       /ˈɪnfɪnət/      死循环
+looping AI calls in batch
 
 i'll (focus/follow up) on this today         今天我会关注(跟进)这件事
 catch up on that        跟进,处理
@@ -1083,11 +1101,6 @@ neglect/overlook/ignore      /nɪˈɡlekt/      无意,疏忽/有意 v
 disregard/ignore           忽略,不予采纳 v
 if I missed anything
 
-stop-gap            临时过渡方案,权宜之计
-need to find a long-term solution                我们需要找一个长期的解决方案
-as a short/long-term solution               作为短期/长期方案
-in the long run/term                                    从长远来看
-
 multiply/divide the value by 10. 把这个值乘以10
 add a to b/subtract b from a          a加b/a减去b
 
@@ -1100,6 +1113,9 @@ hit (performance constraints)     遭遇(性能瓶颈)
 hit                 匹配项 n
 hit (an issue/error)     碰到,遇到报错
 Experience
+We're getting an error
+we are getting 500 error
+experience
 
 as a hands-on task to ramp up on our project
 ramp up 是外企/技术团队高频词：上手,熟悉项目,进入状态
@@ -1145,6 +1161,7 @@ deduplicate         去重 v
 differentiate/distinct/distinction      使不同,区分 v/不同的,明显的 adj/区别 n
 (avoid) repetition/repeat   重复,反复
 duplicate/duplication/de-duplicate    /ˈreplɪkeɪt/    重复,复制 v/复制的 adj/重复,复制品 n/去重 v
+deduplication       去重
 
 (so can i interpret/understand that) it's basically just a database     我能理解/解读为...？
 Is it fair to say (that)...【外企会议/IM高频句式】是否可以理解为…,这么说是否妥当
@@ -1157,6 +1174,7 @@ spot        发现,察觉到
 found
 discover/discovery/retrieve/identify/found     发现,探索 v,n/检索 v/认出,识别 v/找到 v
 did you spot/find/identify/spotted any issues       /spɑːt/     发现问题
+to spot potential risks and define follow-up questions
 
 on/when/while/during            同时,然而,当...时候
 while/and       同时
@@ -1187,6 +1205,7 @@ shown                   /ʃəʊn/
 
 be more than
 beyond
+above
 is far beyond               远远超出了
 move beyond A to B              超越A,转而成为B
 beyond our reach 超出我们可控范围,搞不定
@@ -1208,6 +1227,9 @@ navigate/(enhanced) navigation      /ˈnævɪɡeɪt/ 导航 v/n/优化后的导�
 (why/how) did u (navigate to/land on) that page?         您是如何访问(到达)那个页面的？
 navigate through the page 浏览/操作页面
 navigate        浏览？？？
+redirect            跳转,重定向
+navigating n. 导航浏览
+navigation and scrolling 浏览与滚动
 
 Just a reminder
 remind sb of sth/doing          提醒某人sth
@@ -1241,6 +1263,8 @@ Better to something
 Something would be best
 
 look into 排查,调查
+look into 调查 / 排查
+look into 查看,处理
 look into       调研,处理,核查
 look into               调查,研究,朝...里面看
 check
@@ -1301,6 +1325,226 @@ supposed/proposed       拟定的 adj
 proposed        拟定的,提议的
 intended        预期的,计划的
 expected
+
+fix     固定
+fixed       固定的 adj
+long-term fix 长期修复
+temporary fix
+temporary solution 临时方案
+temporary measure 临时措施
+temporary workaround
+stop-gap            临时过渡方案,权宜之计
+need to find a long-term solution                我们需要找一个长期的解决方案
+as a short/long-term solution               作为短期/长期方案
+in the long run/term                                    从长远来看
+
+call out    提出,点明
+call out 明确指出,列出
+call out    叫喊
+
+as shown/mentioned
+as shown/stated/mentioned below/above          如下所示/如前所述/前文讲到
+as just discussed 正如刚才讨论的
+
+satisfy         满足/使满意,使满足 v
+satisfying/satisfactory                      令人满意的,合适的 adj
+satisfaction                    满意,满足,满意度 n
+
+I’ll go afterwards      我稍后去
+later today 今天晚些时候
+later on 稍后,后来
+at a later stage        稍后
+later today 今天晚些时候
+
+distribute/distribution/distributed locks          分发,分配 v/n    分布式锁 n
+distributed trace           分布式链路追踪
+decentrally manage/distributed management         分布式管理
+
+collapsible         可折叠的 adj
+collapsing
+collapse v. 折叠/收起
+Collapsed
+collapse manually 手动收起
+expand by default 默认展开
+Only the AI suggestion field will be expanded by default
+
+remaining adj. 剩余的,遗留的
+the rest of sth其余的
+the rest of the day         今天剩余时间
+remaining adj 剩余的,待解决的
+
+tuning phase        调优阶段
+at this stage 在现阶段
+phase/stage           阶段 n
+stage                       阶段
+
+speed up        提速
+speed up performance 提升性能
+expedite/accelerate/speed up        /spiːd ʌp/        加快
+
+time consumption 耗时
+consumption             资源
+token consumption     消耗量
+consume/consumption/consuming     /kənˈsʌmpʃ(ə)n/     消耗,消费 v/消费,消耗,调用,使用 n/耗时的 adj
+wasted
+Consumption
+
+measure         测量
+judge
+estimated (duration)/judge      估计的,判断,评价 v/(预估的)持续时间 n/判断
+(human/professional) judgement/judge/estimate      判断,意见,判断力 n/判断,评判,评价 v/人工,专业判断
+
+Is it possible to
+Would you do sth
+would it be possible
+Can i/you
+Are you able to
+if possible     如果可以
+Would you be able to
+see if… 看是否能
+
+tune            调优
+stay tuned/plz bear with us      /tjuːnd/        试目以待,请耐心等候后续通知/请耐心等待,请多包涵
+fine-tune           精细调优 n/精细地,细微的 adj/调校,调整,调节 v
+stay tuned      持续留意、等待通知；
+further updates 后续更新
+stay tuned 持续关注
+subsequent/follow-up/next
+possible next step 后续可能动作
+at a later stage 在后续阶段
+Subsequent
+
+led to
+cause
+lead/led to n(cause)                           导致
+
+overlap/conflict/clash/clashes/clashed/clashing      /ˌoʊvərˈlæp/ /ˈklæʃɪŋ/       重叠 v/冲突 v/n
+conflict with 与……冲突
+
+in the (past)/last few days/months     在过去 几天/数月
+over the past months 过去几个月
+In the past month.
+last two hours.过去2个小时
+
+have no particular idea at the moment           目前还没有特别的想法
+particular adj. 特定的
+particular/particularly     特别的,特定的 adj/细节,详情 n/非常,尤其 adv
+specify/specified/specification/specific/specifically       指定 v/规定,指定的 adj/规格说明 n/明确的,具体的地,特定的,特意的 adj/adv
+particular format 特定格式
+in (particular/detail)/detailedly/specifically       具体来说/详细地 adv
+
+ever since/since then      自从,从那时起一直到现在/从那以后
+since then 从那以后
+and then
+since then
+since
+because
+as
+as/since/bcos/since 句子/bcos of/due to n
+
+plus
+also
+and
+
+
+I thought you meant… 我以为你指的是……
+thought + 过去式从句         原以为
+I thought that 过去时
+原本以为~
+
+On the basis of     基于……
+based on
+based on that       改
+On the basis of our meeting ytd
+as per/according to/based on/as for (me)        按照/根据/基于n/至于/对我来说
+in accordance with 依照,根据
+in accordance with / in line with 依照
+According to
+as per
+
+via/by/through (SNOW/the link below)        通过下方链接
+by/via/using
+over mail 通过邮件
+by
+via
+
+in some time 过一会儿
+shortly         不久,很快 adv
+later
+soon
+
+happy/glad to do
+happy to help (set up/implement if you think it'd be useful)       乐意做某事/如果您觉得有用,我乐意协助搭建或者落地
+
+subject to completion of
+subject to｜正式书面高频短语：以…为条件、受…约束
+subject to 取决于
+depends on
+which will be replicated in prod env, (subject to) approval     受...约束,以...为前提/进行复制,须经批准
+
+addition 新增项
+Additional
+extra
+a further 2 weeks       另外两周
+if further/additional clarification or a call is needed     进一步澄清说明
+
+launch
+release
+go live
+first production release
+launch/release new feature/version         启动,打开,发起,推出,执行 v
+release/unlock             释放 v/n
+
+at least/minimum/maximum/including at minimum:          至少 adv/至少包含
+At a minimum
+minimal
+At least
+minimized/(at) minimum/maximum (changes)      /ˈmɪnɪməm/ /ˈmæksɪməm/     使减少,使缩到最小 v/最小化的,最小化 adj/最小值 n/最小的 adj/最低,至少 adv
+
+Something listed below
+available options will be listed here       可用选项将列于此
+list down       列出来
+enumerate/enumeration/data listed below       /ɪˈnuːməreɪt/       遍历,枚举,列举 v/列出,罗列 n/数据如下
+
+plz supplement any missing items       请补充遗漏内容
+supply/offer/provide        供应,提供 v/供应 n
+supplementary补充的
+supply/supplement       /ˈsʌplɪmənt/     供应,提供 v/补充,增加,增补 v
+
+groups required         所需的
+do sth As required      按要求
+upon your request 应你要求
+as needed
+as needed
+If required
+
+proceed with the standard process 按标准流程推进
+standardized标准化
+benchmark（原文 bench mark 分开写）专有：基准、对标
+standard
+standardize/standardising/standardizing     /ˈstændərdaɪzɪŋ/        使符合标准,使标准化 v
+just(totally) normal/standard practice/quite common       正常操作
+(acceptance) criteria/standard/benchmark       /ˈbentʃmɑːrk/       标准/验收标准/基准,基准
+
+prototype/prototyping       /ˈproʊtətaɪp/         (制作)原型 v,n/原型开发
+mock-up原型,效果图
+mock-up     原型/界面稿
+
+let's say for/such as/for example       举例来说/多个例子/举例1–2个
+such as
+like
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

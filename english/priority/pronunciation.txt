@@ -30,9 +30,7 @@ recruit         /rɪˈkruːt/      招聘,招收,招募 v
 partner     /ˈpɑːtnə(r)/        搭档 n
 throughout (the entire software development lifecycle)      /θruːˈaʊt/      遍及,到处,自始至终,贯穿整个时期 adv/prep
 accomplish/accomplishment/achieve/achievement/implement     /əˈkʌmplɪʃmənt/     实现,成就,成绩(功能落地,开发实现) n/
-supply/supplement       /ˈsʌplɪmənt/     供应,提供 v/补充,增加,增补 v
 discard/dismiss     /dɪˈskɑːd/ /dɪsˈmɪs/        扔掉,弃置 v/摒弃,开除,解雇,不考虑,不理会 v
-stay tuned/plz bear with us      /tjuːnd/        试目以待,请耐心等候后续通知/请耐心等待,请多包涵
 opt out of      /ɒpt aʊt əv/      选择退出 v
 ethical         /ˈeθɪk(ə)l/         道德的,伦理的,合乎道德的 adj
 emerging/newly        /ɪˈmɜːdʒɪŋ/         新兴的,发展初期的 adj
@@ -44,7 +42,6 @@ commercialize/commercial        /kəˈmɜːʃəlaɪz/      使商业化,使商�
 vendor      /ˈvendə(r)/     供应商
 disciplinary (action)       /ˌdɪsəˈplɪnəri/        纪律处分
 snooze      /snuːz/     小睡,打盹儿,延后提醒 v/n
-rollout     /ˈrəʊlaʊt/         推广,试运行 n
 logistics       /ləˈdʒɪstɪks/       运维,后勤资源 n
 tidy/tidier/tidiest     /ˈtaɪdi/         整洁的 adj
 prolong/prolonged     /prəˈlɒŋ/         延长 v/长期的,延长的 adj
@@ -52,7 +49,6 @@ crash/application crashing      /ˈkræʃɪŋ/       崩溃 n/系统崩溃
 swap/switch/replace     /swɒp/      替换,切换 v
 isolate/quarantine      /ˈkwɒrəntiːn/       隔离,孤立 v/隔离 v/n
 quartermaster info      /ˈkwɔːtəmɑːstə(r)/          统筹,后勤信息
-expedite/accelerate/speed up        /spiːd ʌp/        加快
 seek/sought/seeking     /sɔːt/ /si:kɪŋ/      寻找,寻求 v
 arise/arose     /əˈraɪz/ /əˈrəʊz/        产生,出现 v
 note/noted/noting/notes     /ˈnəʊtɪŋ/   注意 v
@@ -96,7 +92,6 @@ upsert(update + insert)                      /ˈʌpsɜːrt/
 auto-increment id               递增 id
 typology                        类型学,分类体系 n
 forum       /ˈfɔːrəm/       研讨会议,讨论会,论坛
-minimized/(at) minimum/maximum (changes)      /ˈmɪnɪməm/ /ˈmæksɪməm/     使减少,使缩到最小 v/最小化的,最小化 adj/最小值 n/最小的 adj/最低,至少 adv
 be capable of doing sth/be able to     /ˈkeɪpəb(ə)l/    能够,有能力做某事
 crime       /kraɪm/     罪,罪行,犯罪 n
 territory       /ˈterətɔːri/        领地,领域 n
@@ -121,7 +116,6 @@ equal/equality/equality-only    /iˈkwɑːləti/    相等的,相同的 adj/等�
 cumulative bug fix/accumulated log/accumulate   /ˈkjuːmjəleɪtɪv/  积累的,渐增的,累积的 adj/累积的 adj/积累,积攒 v
 normality/abnormality/abnormalities     /nɔːˈmæləti/     常态/异常,畸形,变态 n
 (improved security) posture/attitude    /ˈpɑːstʃər/  态势,态度,立场,姿势/增强的安全态势/态度 n
-dedicated/proprietary   /ˈdedɪkeɪtɪd/ /prəˈpraɪət(ə)ri/     专用的,专属的 adj/专有的,所有的,私有的,闭源的 adj
 receive/receipt/recipient   /rɪˈsiːt/       获得,得到,收到 v/接收 n/接收者 n
 (be) mindful/careful      /ˈmaɪndfl/          留心,注意,审慎 adj
 very/quite/extremely/incredibly     /ɪnˈkredəbli/     相当/极度,非常 adv
@@ -220,7 +214,6 @@ imagine/imaginary/imagination/image       /ɪˈmædʒɪneri/       想像,设想
 (in) reality/actually (not)     /riˈæləti/      真实,现实 n/实际上,事实上/实际上不是
 mitigate (the risk of service outage)/mitigation/eliminate       /ˈmɪtɪɡeɪt/       减轻,缓和 v/缓解风险/剔除,根除 v
 convert momentum into measurable outcomes     /moʊˈmentəm/ /ˈmeʒərəbl/       势头,冲力,推力 n/可量化的 adj/将发展势能转化为可量化成果
-overlap/conflict/clash/clashes/clashed/clashing      /ˌoʊvərˈlæp/ /ˈklæʃɪŋ/       重叠 v/冲突 v/n
 deactivate (account)/deactivation/activate   /diːæktɪˈveɪʃən/    停用,注销 v/n/注销账户
 activate/reactivate/deactivate        /ˈæktɪveɪt/         激活/重新激活,使恢复活动/停用,注销 v
 propagate error/exception       /ˈprɑːpəɡeɪt/           散播,宣传,同步,下发,向上传播(异常) v
@@ -318,14 +311,11 @@ yield/return        /jiːld/     产生,返回 v
 document (validity) checks        /vəˈlɪdəti/         有效,合法 n/文档有效性校验
 (data/average) volume/size     /ˈvɑːljəm/     数据量/平均数量/音量 n
 (resources are very) tight        /taɪt/      牢固的,紧身的 adj/资源紧张
-(acceptance) criteria/standard/benchmark       /ˈbentʃmɑːrk/       标准/验收标准/基准,基准
 intermittent (call/instability)/Regular     /ˌɪntərˈmɪtənt/        间歇性的,断断续续的 adj/间歇调用/间歇性不稳定
 offensive/rudely/rudeness       /əˈfensɪv/      无礼的,冒犯的 adj/无礼的 adj/无礼 n
 lightweight     /ˈlaɪtweɪt/     轻量的 adj/轻量级 n
 disruptive/disruption      /dɪsˈrʌptɪv/      引起混乱的,破坏的 adj/扰乱,中断 n
 git hooks       /hʊk/       Git钩子
-standardize/standardising/standardizing     /ˈstændərdaɪzɪŋ/        使符合标准,使标准化 v
-prototype/prototyping       /ˈproʊtətaɪp/         (制作)原型 v,n/原型开发
 exploration & experimentation       /ɪkˌsperɪmenˈteɪʃn/           探索,研究/实验,尝试
 verbatim        /vɜːrˈbeɪtɪm/            一字不差地,逐字地 adj/adv
 (this sql script), plz keep (handy/it readily available)        /ˈhændi/           这条SQL脚本,请留存备用
@@ -374,7 +364,6 @@ that would already help organize output这样就已经有助于
 anyone
 anyone else
 continuously    进行时/进行时被动
-every time/only after/when
 to be further discussed有待进一步讨论
 (Human/business) user业务人员
 That’s a great tip      这个技巧很棒
@@ -388,49 +377,26 @@ pass criteria
 
 
 
-Incremental         /ɪnkrəˈməntl/     去做
-fix     固定
-Redirect
-Can i/you
-Are you able to
-if possible     如果可以
-Is it possible to
-Would you be able to
-call out    提出,点明
-call out 明确指出,列出
-call out    叫喊
-set a date          定日期
-nail down a date            敲定日期
-lock in a date 敲定日期
+Incremental         /ɪnkrəˈməntl/     增加的，递增的(去做???) adj
+
 until year-end 到年底
 send out a mail     发一封邮件
 drop/send a mail 发一封邮件
 post a result back 回传结果
-mock-up     原型/界面稿
-as shown/mentioned
-as shown/stated/mentioned below/above          如下所示/如前所述/前文讲到
-as just discussed 正如刚才讨论的
 This is how it will look
-Much cleaner
-Or should we raise a ticket somewhere
-first production release
+(a little/Much) (cleaner/better)
+looks much better 看起来好多了
 confirm this works (for you/on your side) 确认对你可行
-satisfy     满足
-satisfy                         使满意,使满足 v
-satisfying/satisfactory                      令人满意的,合适的 adj
-satisfaction                    满意,满足,满意度 n
+
 arguments
 param
 arguments / parameters
-thought         原以为
 how long sth might take
-discuss the same            讨论此事
 incorporate         接入,纳入
-incorporate                 合并 v
+incorporate     合并 v
 Onboarding
-evaluation rules            评估规则
-initial evaluation      初步评估
-eval traces 评估链路追踪（evaluation traces）
+initial (eval/evaluation) (rules/traces)     /ɪˈvæl/     初步评估/评估规则/评估链路追踪
+
 
 drive v. 牵头,推动
 driven by n     被n驱动,主导,制约
@@ -440,9 +406,9 @@ completion timeline     完成时间线
 timeline to resolution 解决时间线
 follow up with sb           与某人跟进确认
 confirm with sb
-at a later stage        稍后
 We are seeing sth
 no later than           不晚于
+before
 continue until          持续到
 I have no idea
 I don't know
@@ -451,140 +417,83 @@ Anyone      有人....吗？
 someone
 associated usage costs 相关使用费用
 
-pick it up 接手,处理
-meet the timeline 赶上排期
-once sorted out 处理好后
+pick it up          接手,处理
+meet the timeline           赶上排期
+once sorted out     处理好后
 once done/ready
-what’s left 剩下的事项
-what’s left to amend 待修改事项
+what’s left     剩下的事项
+what’s left to amend            待修改事项
 
-something needs to be improved 有待改进
+something needs to be improved      有待改进
 second half of tomorrow 明天下午
-PFB = Please Find Below     如下
-one day 有一天
-later today 今天晚些时候
+Afternoon Tomorrow
+one day         有一天
+someday
 meaningless     无意义的,没有参考价值的
 queries that need clarification 待澄清问题
 book some time with sb 约某人时间
 book some time 约时间
 clear enough 足够明确
-In any case
+In any case     无论如何
 anyway          总之,反正
 Got no power there
 I don’t have authority/permissions there        我没有权限
 break the controls      违反管控要求
-
+violate/violation/break/breach/breaching        违反,违背,触犯 v/违规 n/违反/违反,破坏
 turn off/disable      关闭
-dead loop       死循环
-revert      回滚
-can someone brief what's happening right now有没有人简单说明下当前情况
+can someone brief what's happening right now        有没有人简单说明下当前情况
 managed platform            托管平台
-distribute/distribution/distributed locks          分发,分配 v/n    分布式锁 n
-distributed trace           分布式链路追踪
-decentrally manage/distributed management         分布式管理
 
 consume/use
 The same applies to… ……同理
-looks much better 看起来好多了
 mean/meant
-collapsible adj. 可折叠的
-collapsing
-collapse v. 折叠/收起
-Collapsed
-expand by default 默认展开
-collapse manually 手动收起
-
-by default
-Only the AI suggestion field will be expanded by default
-
-later today 今天晚些时候
-later on 稍后,之
-we are getting 500 error
-convenient to do something.
-Much easier to do something.
-deduplication去重
-Distinct
-
-hop on a call 开个短会
-quick call
-
-log in / log on 登录
-
-concise adj. 简洁的
-
+convenient to do sth
+Much easier to do sth
+easy to do sth
 easy to read 易读
+hop on a call       开个短会
+quick call
+concise adj. 简洁的
 
 clear structure 清晰结构
 well-structured
-
 guide sb in doing sth 引导某人做某事
-
 go to jail 字面“坐牢”，职场口语戏称“踩合规红线,惹法律风险”
-
 grounded adj. 有依据的,站得住脚的
 it should be quite cost-effective
-
 cost by team 按团队统计成本
-
 cost-effective 性价比高,成本低
-
 record / report the cost 记录/上报成本
 track
-
+trace
 officially supported 官方支持
-
 approved for production use 可投产使用
 Approved for production usage
-Deprecated
-
-remaining adj. 剩余的,遗留的
 
 agreed adj. 商定的
 Proposed
 
 sensible adj. 合理的
 Reasonable
-
-let's say 比如说,姑且定为
+let's say       比如说,姑且定为
 let’s go with 3 years
 
-tuning phase 调优阶段
-
-
-time consumption 耗时
-processing speed 处理速度
-stat        statistics
-speed up 提速
-speed up performance 提升性能
-help sb out 帮忙解决
-track down 追查
+take sth into approvals         将…拿去报批,走审批
+processing speed            处理速度
+at a striking speed         以惊人的速度
+help sb out     帮忙解决
+track down      追查
 ended incomplete？
-measure v. 测量
-judge
-temporary measure 临时措施
-temporary workaround
-imminent 紧迫的
-tune 调优
-long-term fix 长期修复
-stack 技术栈
+imminent        /ˈɪmɪnənt/      即将发生的,紧迫的 adj
+stack       技术栈
 may/might be able to do sth
 或许可以do sth
-Is it possible to
-would it be possible
 estimated adj. 估计的
-led to
-cause
 color coded 标色
 color-coded
 highlight
-possible next step 后续可能动作
-beyond
-above
 end up with 最终结果
-conflict with 与……冲突
-over the past months 过去几个月
-In the past month.
-endless adj. 无休止的
+endless adj     无休止的
 tight deadlines
 truly grateful
 countless changes
@@ -593,110 +502,160 @@ As we learn and work
 feast n. 大餐
 right after 就在……之后
 RSVP = 请回复
-
-
-
 small update 小更新
-
-particular adj. 特定的
 
 without explaining 未做说明
 Are you aware of anything called “category”?
-since
-because
-as
 
 narrow down 缩小范围,定位问题
 We need to narrow down whether we are not retrieving the files, or whether the files were returned but the agent is not picking them up.为啥进行时
 
-custom input 手动录入
+custom input            手动录入
 
-particular format 特定格式
 
-extractable
+extractable     /ɪkˈstræktəbl/          可提取的，可抽出的 adj
+downloadable            可下载的 adj
 One out of six files
-
 one out of six 六个中的一个
-
 staging area 暂存区
-
+STAGED 暂存状态
 take it for you 代你跟进
-
 take it forward 跟进推进
 I’ll take it forward for you
 
-downloadable 可下载的
-
 secure the budget 争取预算
-
-STAGED 暂存状态
-
-hence 因此
-However
-plus
-
-addition 新增项
-Additional
-I thought you meant
-
-I thought you meant… 我以为你指的是……
 Present
 Existed
-
 leave your message 留言
-
 need sb here too 也需要某人加入
-
 mate 伙计
 guys
-in accordance with 依照,根据
-According to
 appropriate care 妥善保管
 please handle it with appropriate care and in compliance with
-
-in accordance with / in line with 依照
-Is it possible to
-Would you do sth
-
-see if… 看是否能
 
 how they do that 他们怎么做
 learn how they do it
 
 offload v. 分流,卸载
-
-over mail 通过邮件
-by
-via
-
 should be fine 应该可以
-
 tag v. 标记
 tag it as
 make it as
 classified as 归类为
 
-look into 查看,处理
-
 offload workloads 分流负载
-shortly
-later
-soon
-be bombarded with 被……狂轰滥炸
-chaotic adj. 混乱的
-install
-build
+be bombarded with       /bɑːmˈbɑːrd/        被……狂轰滥炸
+chaotic     /ke'ɑtɪk/         混乱的 adj
 in place 就位,落实
 ad-hoc
 short
 briefly
-happy/glad to do
 support on/with 支持
 Or should we raise a separate request
-as usual 照常
+Or should we raise a ticket somewhere
 we're already familiar with the case, so no worries
-potential blocker 潜在阻塞项；dedicated adj. 专用的
-The only potential blocker we see is
+
+
+this is conditional on
+conditional approval            有条件审批(先放行,后续补齐材料)
+rollout     /ˈrəʊlaʊt/         推广,试运行 n
+roll out        推出、上线、铺开交付
+
+If you want it, you can make it
+
+reach out
+contact
+identify contacts       确认对接人   常用么
+out of the picture      排除在外、不再考虑
+
+Proceed Conditional
+Proceed [is] conditional
+could you advise who else can review our request
+target live date            目标上线日期
+Our target go-live date
+please advise           请告知
+
+as applicable       视情况、如适用
+where applicable
+namely      即，也就是 adv
+
+against relevant requirements       对照相关要求
+
+manual review effort        人工审核工作量
+assessor capacity       评估人员产能/处理能力
+cut down manual review effort and boost assessor capacity
+
+autonomously            自动地、自主地
+automatic/automatically             自动的 adj/adv
+
+accountable assessor        负有责任的评估人
+with potential scaling up to
+actual impact       实际影响
+responsive to       对……及时响应
+be responsive to        及时响应
+slipped by
+
+HO          Handover 交接
+Work out together
+will go through xxx approval
+all of them
+
+as a comparison against：用来和……对比
+though      不过
+I would say there is no need to
+I would say there is no need to add more than that
+It's good enough.
+I would say
+
+refresh one’s memory｜职场固定短语：提醒一下、帮你回忆一下
+
+tricky adj.【高频职场】棘手、有风险、不好处理
+with me copied on the email
+till now 改成 to date
+finalising
+No party
+nobody
+what now
+
+in place of 固定搭配：代替、取代
+
+It's no longer an option
+so we have an alternative
+fair
+a fair amount
+主句 regardless, whether 从句
+无论如何xxxx，不管.....
+is comparable to
+and
+while
+also
+preference
+preferred
+provide
+offer
+
+a bunch of｜口语：一批、多个
+worse
+though
+However
+
+May I know how soon it could be approved
+May I know how long it could be approved
+as shown in screen shot
+
+
+Initial Launch 首次上线
+
+
+point this out【固定搭配】指出（问题）
+locate
+Identify
+in some time稍后
+later
+late
+shortly
+allowlist 白名单
+
 sth built for you
 omitting
 advise the outcome 告知结果
@@ -722,9 +681,6 @@ just a reminder that
 date-validity verification
 
 does anyone know… 有人知道……吗
-infinite loop
-
-dead loop
 
 at noon 中午
 It succeeded once at noon
@@ -732,7 +688,6 @@ right now
 now
 
 ask about 询问
-challenges or blockers
 
 going on 正在进行
 
@@ -792,7 +747,7 @@ similar to the approach used in… 与……用过的做法类似
 a successful deployment feels like a gamble
 
 substitute for
-1. Given that we only have two days left 考虑到我们只剩两天时间
+Given that we only have two days left 考虑到我们只剩两天时间
 This is similar to the approach used in
 
 in the interest of time 为节省时间
@@ -815,7 +770,7 @@ specific
 exact
 log off
 get off work
-- proposal：n. 方案、提案
+proposal：n. 方案、提案
 Diary clashes
 based on previous discussion and alignment
 could u please share how long it might take
@@ -825,7 +780,6 @@ Is this up to date
 
 mandatory / optional
 
-build / set up
 in case anyone is interested 如有兴趣
 come across 偶然遇到
 any of them 其中任何一个
@@ -888,23 +842,18 @@ hold onto / plan around the date 锁定排期
 poll轮巡
 decently adv. 尚可、过得去
 close this off 闭环、收尾
-drop a mail 发一封邮件
 work it out 解决
 address
 comment out 注释掉（代码）
 Commenting out the dependency should only be considered a temporary fix
-
 comment-out n. 注释操作
-temporary solution 临时方案
 so as not to
 
 be off 不在岗
 When is that?
 might not be able to 可能无法
 I thought he was off for the full day
-I thought that 过去时
-原本以为~
-1. On another topic 换个话题
+On another topic 换个话题
 By the way.
 i've been trying to do sth
 我一直在
@@ -943,7 +892,7 @@ joint plan
 walk me through it 带我过一遍操作
 
 tomorrow would work 明天也行
-2. this differs somewhat from 这与……略有不同
+this differs somewhat from 这与……略有不同
 differ from the previous approach
 Distinct
 区别的？？？
@@ -951,9 +900,7 @@ Different
 
 treat A as B 把 A 视作 B
 i'll forward the invitation to you as well
-3. is as follows 如下
-soon
-shortly
+is as follows 如下
 locate v. 找到,定位
 I'll get back to you shortly
 a string of 一串
@@ -970,9 +917,6 @@ revert to you
 I'll get back to you with an answer today
 will proceed with the standard process for sth
 
-at a later stage 在后续阶段
-Subsequent
-
 necessary arrangements 必要安排
 Agreement
 in place
@@ -983,7 +927,6 @@ irrelevant adj. 不相关的
 
 different combinations of 不同组合
 
-proceed with the standard process 按标准流程推进
 syncing
 so they get a sense of what
 
@@ -997,11 +940,7 @@ promote to PPD / promote to prod
 We're getting a error
 suddenly it started failing today
 what needs to be done需要做什么
-​4. so we don't hit this again → 以免再次出问题
-
-in some time 过一会儿
-shortly
-later
+​so we don't hit this again → 以免再次出问题
 
 so we don't fail again 以免再次出错
 
@@ -1048,9 +987,6 @@ be planned for 计划安排在
 要是某一天
 be planned on？？？
 
-the rest of sth其余的
-remaining
-
 make it 赶上,做成
 I'm not sure we can make it
 
@@ -1065,9 +1001,6 @@ added following a request from sb 应某人要求新增
 no later 不得更晚
 At the latest.
 so we can proceed without delay
-
-upon your request 应你要求
-as needed
 
 fulfil v. 满足
 Satisfy
@@ -1136,7 +1069,7 @@ Something is off 不对劲,出问题了
 
 short summary 简要总结
 overview
-1. I believe 我认为
+I believe 我认为
 i think
 list out
 
@@ -1175,8 +1108,8 @@ be involved in 参与
 lost adj. 丢失
 coordinate v. 协调
 make sure nothing is missed
-4. and will be offline within the next hour 一小时内就下班离线
-3. as the DSS team sits in China 因为 DSS 团队在国内（中国）
+and will be offline within the next hour 一小时内就下班离线
+as the DSS team sits in China 因为 DSS 团队在国内（中国）
 If possible.
 If feasible
 
@@ -1205,7 +1138,7 @@ it might be better (for you) to
 go back on 回到（某邮件/话题）
 
 revisit that email 回看那封邮件；above and beyond 超额付出,加倍努力
-4. something like that 大致如此
+something like that 大致如此
 which in turn blocks the pilot
 
 with each additional work / request每增加一项工作/请求
@@ -1229,8 +1162,6 @@ for example
 
 following prep. 在……之后
 it was discovered that 经发现
-Consequently 因此
-so
 good but not good 表面好,实际不行
 It looked good, but it's not actually working. / It sounded fine, but the outcome isn't good.
 Could you list out the following items
@@ -1240,7 +1171,6 @@ apart from
 
 breaking point 断点
 打断点，调试？？？
-since then
 What needs to be done
 name v. 指明
 has this worked before or never
@@ -1248,20 +1178,21 @@ This needs to be further identified
 has just made one release
 correlation
 
-look into 调查 / 排查
-
 User is not authorized to perform the action 用户无权执行该操作
 
 agree on 就……达成一致
-4. Pls confirm if anything is missed 如有遗漏请确认补充
+Pls confirm if anything is missed 如有遗漏请确认补充
 Please confirm if anything is missing
 only if 仅当……才
+only if：只有……才
+every time/only after/when
+if only：要是……就好了
+if only (the deployment could finish today)       要是...就好了/要是部署今天能完成就好了
+(n) only (n)/only after sth/only(simply) for fun     仅限,仅此,就这么点/只有.../只有在sth之后/只是为了好玩
 
 yesterday alone 仅昨天一天
 
 ~$150 a day 每天约 150 美元
-
-infinite loop 死循环
 
 may just be us 可能就是我们这边
 
@@ -1270,7 +1201,6 @@ drop/miss a field 漏掉字段
 cost jumped to 成本冲到
 
 be cautious 谨慎
-looping AI calls in batch
 
 turn on 开启
 enable
@@ -1309,14 +1239,11 @@ refer to
 
 add up 累积
 Have you done sth yet?
-(don't) - waste time doing 浪费时间做某事
+(don't) waste time doing 浪费时间做某事
 don’t spend time updating
 We just need
 We only need
-last two hours.过去2个小时
 
-since then 从那以后
-and then
 
 before and after results 改动前后对比结果
 before-and-after comparison
@@ -1351,7 +1278,6 @@ snippet n. 片段,截图
 Screenshot
 The snippet above shows what it looks like when
 
-navigating n. 导航浏览
 It will make (doing) sth easier
 
 new line 换行
@@ -1359,7 +1285,6 @@ new line 换行
 bold font 加粗字体
 the line-break and bold-font issues
 
-navigation and scrolling 浏览与滚动
 can this be apply/extended to all
 
 future issues 后续问题
@@ -1402,14 +1327,12 @@ Once again.
 hop on a call 接上电话
 in further detail 更详细地
 in more detail
-2. action closed 事项已闭环
+action closed 事项已闭环
 Not Applicable (N/A) 不适用
 scoring outcome 评分结果
 apply
 apply to
-We're getting an error
-experience
-1. I recall that 我记得
+I recall that 我记得
 As I recall
 and
 also,
@@ -1430,13 +1353,7 @@ versus high or extreme
 
 sorry for my late reply迟复为歉
 This is great although I would just change it to
-mock-up原型,效果图
 collapsible ：可折叠的
-plus
-also
-and
-be looking to ：打算,计划
-intend？？？
 as when we experimented with Tool Tip the UI was not good at all？？？？
 commentary
 comment
@@ -1465,9 +1382,6 @@ as shared before 如前所述
 
 no/None
 chase down dependencies
-
-guarantee v. 保证
-commit to
 
 works right 运行正常
 work correctly
@@ -1504,7 +1418,8 @@ draft
 closest to him 跟他最熟
 
 
-and/also
+
+
 relationship experience     感情经历
 dating experience       约会/恋爱经历
 You worry/think too much      你担心得过多了
@@ -1521,9 +1436,6 @@ a bit worried
 sth I would expect but don't see
 ongoing operation           持续运行
 enabling ongoing operation          保障持续运行
-the rest of the day         今天剩余时间
-remaining adj 剩余的,待解决的
-redirect            跳转,重定向
 Preliminary AI output       初步的，预备的 adj/初步AI输出
 half n/an hour          半小时
 
@@ -1560,11 +1472,7 @@ I ask as =
 I'm asking because          我这么问是因为
 pending tuning      待调优
 SIT = System Integration Testing        系统集成测试
-a further 2 weeks       另外两周
-Additional
 as soon as 句子     主将从现
-go live
-release
 please see below            请看下方
 as well as      以及,和
 
@@ -1620,7 +1528,6 @@ N/A             Not Applicable 不适用
 formatting      排版
 
 What's up
-do sth As required      按要求
 For rest of 10 days in november
 Nothing is under control, we need to pause一切都失控了，我们需要暂停
 Out of control
@@ -1681,11 +1588,10 @@ anyone
 Does anyone else have the same issue
 I am trying to avoid reading the trail
 抱歉我不想翻聊天记录了
-Would you be able to
-Is it possible to
 message v. 发消息
 I will message you later
 performance stat(Statistics) 性能统计数据
+statis = stats / statistics 统计数据（拼写省略）
 compile v. 汇编,整理
 arrange整理？？
 color-coded
@@ -1813,10 +1719,6 @@ before today 4pm
 the rest of 10 days in November
 instead     取而代之
 bottom line     核心底线,归根结底
-extra
-addition
-wasted
-Consumption
 Break
 Conflict
 break                           出错 v
@@ -1870,10 +1772,6 @@ service tier/tiering       /ˈtɪərɪŋ/       服务分级
 minor/moderate/major/extreme            轻微,中等,重大,极高
 i need you to be specific
 go through approvals            走审批流程
-take sth into approvals         将…拿去报批,走审批
-consumption             资源
-token consumption     消耗量
-consume/consumption/consuming     /kənˈsʌmpʃ(ə)n/     消耗,消费 v/消费,消耗,调用,使用 n/耗时的 adj
 optimal     /ˈɑːptɪməl/     最优的
 best
 not ideal
@@ -1907,8 +1805,6 @@ line of thought     思路,想法脉络
 latter      /ˈlætər/        后者 n/后者的；末期的，后期的 adj(两者之间的)
 
 
-list down       列出来
-enumerate/enumeration/data listed below       /ɪˈnuːməreɪt/       遍历,枚举,列举 v/列出,罗列 n/数据如下
 It’s a special case这属于特殊情况
 focus areas/point/items 重点工作项
 Nothing formal不用很正式
@@ -1918,10 +1814,8 @@ Just to give a sense that we are heading in the right direction/making progress
 lock down 冻结
 battle cards        /ˈbæt(ə)l/      项目简报
 push on that 推动跟进这件事
-I’ll go afterwards我稍后去
 heads-up        提前知会,跟大家说一声
 work for sb 隶属于某人,是某人下属
-as a result 因此
 ask for response 索要回复
 Apologize for setting up this Teams group
 extenuating circumstances 特殊情况,情有可原的紧急情形        /ekˈstenjuˌeɪt/
@@ -1943,9 +1837,6 @@ would like to
 give us a clue      /kluː/      给我们线索,帮助定位问题
 quick question 请教一下,问个小问题
 necessary adjustments       必要调整
-at this stage 在现阶段
-phase/stage           阶段 n
-stage                       阶段
 Event Broker 事件总线
 
 thank you for reaching out
@@ -1982,7 +1873,6 @@ logging and monitoring 日志与监控
 attestation /ˌæteˈsteɪʃn/ n. 证明,确认
 transfer        传输
 transit/transition/conversion     /ˈtrænzɪt/          传输,运输,运送 n/过渡,转变 v,n/转变,转换 n
-identify contacts       确认对接人   常用么
 jump on a call 开线上短会,拨入会议
 a variety of = various 各种各样的
 various/variety/varieties       各种各样的 adj/种类,品种 n
@@ -2023,7 +1913,6 @@ I will highlight this in the email I am going to send
 I will highlight this point in the email I’m about to send
 severity /sɪˈverəti/            严重性
 Importance
-by/via/using
 reputational impact         声誉影响
 central password management         统一密码管理
 central
@@ -2054,8 +1943,6 @@ Do I need to set things up again if I move to another
 set things up 进行配置,move to another instance 切换至另一个
 Assign and oversee members      分配并管理成员
 simply follow the steps         只需按照步骤操作
-extra
-Additional
 
 a tricky problem
 extra 40 minutes increase/increased
@@ -2087,6 +1974,176 @@ inspect v. 查看,核查,检查
 
 
 
+
+through to 直至；
+until
+granular details 细节
+copied 被抄送
+correspondence
+
+as soon as you receive the notice
+
+
+
+treat with caution 固定搭配：谨慎处理
+available
+working correctly
+alongside (prep.) 和……同时、并行
+
+assertion (n.) 测试专有名词：断言
+separate copy 单独副本
+
+confidential information 合规高频：保密信息
+any one of installation methods
+
+authorised (BrE) 授权的；美式：authorized
+Approved
+Security reminder
+publisher
+author
+
+assertion 断言
+
+confidential 保密的
+
+
+icon 图标
+with a limit of
+When requesting help, include related url, what you tried and the error.
+don't do sth1, do sth2 instead
+
+(Are there) any fixes pending
+after the freeze lifts
+at the latest 最迟
+
+
+earlier days 早些时候、此前
+in two respects / on two counts
+
+go into fast follow 进入快速跟进版本
+
+there is value in doing sth 做某事有价值
+
+doing so 如此做
+
+That's not what I meant. 我不是这个意思
+throughput n. 吞吐量
+
+
+at that time 当时
+from a week ago
+
+Same as above 同上；
+Overall total 总计
+
+wrap up：【高频职场短语】收尾、结束
+
+extraordinary：形容词，出色的、非同一般的
+Legendary
+
+interactive：形容词，交互式的
+
+accomplish：【高频职场动词】完成、达成
+Accomplishment
+
+powered by：【固定搭配】由……驱动 / 提供支持
+
+inline preview：【专业术语】内嵌预览
+
+animations：名词，动画
+
+double-click：双击
+
+turn your sound on：打开音量
+
+fullscreen：名词，全屏
+
+craft：岗位职能 / 角色
+year‑end
+Accomplish together共同完成
+Complete
+Huge thank
+every craft in the Pod
+unforgettable
+even stronger 2027
+
+engaging：形容词，吸引人的、生动的
+
+showcase：【商务高频动词】展示、呈现
+show
+
+throughout
+across
+
+annual summary：年度总结
+it’s an engaging way to showcase
+execute
+invoke
+
+streaming solution 技术短语：流式处理方案
+the streaming solution proposed to optimise the timeout
+
+indicate a specific date 给出具体日期
+has/haven't done sth in a while, as I've been doing sth
+Mandays  人天
+in person-days
+
+be placed onto 被放入、纳入
+
+Mandays / person-days 人天
+
+be considered 被视为、被当作
+be treated as
+
+Anyone interested in attending can do sth
+
+have a view on sth 固定搭配：对某事有看法、有立场
+
+tons of 口语：大量、一大堆
+
+go mad 口语：抓狂、受不了
+going mad
+masking mechanisms脱敏机制
+
+see the point (in) doing 固定搭配：觉得做某事有必要/有意义
+I don't see the point in doing sth when we should do sth
+when反而？？
+along with 以及
+move on前进
+Up to a day after approval
+lag behind
+Start menu开始菜单
+pattern
+model模式
+We just do the best we can
+Legendary.
+Feature
+Functionality
+
+Is there anything we can do to help prioritise this
+The sooner we can do sth, the better
+review parties 审核方
+provided that
+be permitted to do 被允许做
+allowed
+
+how's…going ……进展如何
+how's the email progressing
+as if 仿佛、好像
+
+sign off 签字确认
+
+come through 产出、跑出来
+
+have sth in place 已落实安排
+
+confirm in writing 书面确认
+
+this is a blocker for the xxx work. I need to escalate it to xxx; I hope you understand.
+outstanding adj. 未完成的、待办的
+TODO
+Agree on actions and next steps
+prioritise v. 排优先级
 as long as
 way too many            实在太多
 in theory/ideally           理论上来说
@@ -2152,8 +2209,6 @@ in terms of         在……方面,关于
 
 we are simply getting all approvals ready
 followed your approval        在您审批之后
-additional
-extra
 outstanding        未完成的,待处理的
 outstanding (defect)         未解决的,杰出的,优秀的 adj/严重缺陷
 in one go        一次性

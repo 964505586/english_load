@@ -3,7 +3,6 @@ u can start on this first & work on that one afterwards      先做这一项,之
 u may prioritize other ticket for now/may work on other tickets first         可以优先做其他ticket
 which one should i prioritize & work on first/which one has the highest priority        应该先做哪一个/哪个优先级最高
 we should (prioritise bug fixes over) new features      优先考虑a,而非B/应该优先修复bug,而不是做新功能
-happy to help (set up/implement if you think it'd be useful)       乐意做某事/如果您觉得有用,我乐意协助搭建或者落地
 (will keep you posted here) as we go       随着推进,过程中,(在此处持续同步消息)
 are we okay with sth            我们是否认可,接受某物
 what happens next           接下来会怎么样,下一步是什么
@@ -29,7 +28,6 @@ we'll be needing/expecting your approval (by the upcoming call)       将来进�
 hi jack, (how’ve you been/how are you doing lately)? [(have u) been/(are u) keeping] busy?       最近过得怎么样
 that's it/all       就这样
 the info I got was it would be done by end of Sep        我得到的信息是：
-if only (the deployment could finish today)       要是...就好了/要是部署今天能完成就好了
 not sure if I can help (here/with this)        我这边未必能提供帮助
 If issues still occur        如果仍然出现问题
 it won't take much time     不会花太多时间
@@ -76,7 +74,6 @@ this is (just/simply) my personal (perspective/view/retrospective)            �
 u need to update the uk schema to align(be consistent) with hk            您需要更新uk schema以使其与hk保持一致
 look/sounds like ur situation is (different/not same) from mine                看起来/听起来您的情况与我的情况不同
 no further error so far                     到目前为止没有再出现错误
-have no particular idea at the moment           目前还没有特别的想法
 of course, it wasn't me who caused it               当然,造成这一情况的并非是我
 let jenkins rest for a while        让jenkins休息一会
 we usually/normally do it this way, unless someone challenges it            我们一般都这么做
@@ -171,7 +168,6 @@ so that u can (better) understand the project (more)          以至于你能更
 to ensure its continued stability & performance       为确保其持续的稳定性和性能
 plz address it at the earliest to avoid further escalation       请尽快处理此事,以免情况进一步恶化
 make ur work easier, faster & more effective        让您的工作变得更轻松,更快捷,更高效
-plz supplement any missing items       请补充遗漏内容
 let's hang over (the work) to Jack     接下来交给杰克来讲,现在请杰克发言/把工作交接给杰克
 (it's a scenario we didn't cover/the situation wasn't covered) b4     这情况之前未曾涉及
 guides are available here          在此处可用,可查看
@@ -241,7 +237,6 @@ work with Jack together on SAS      和sb协同工作
 all the best on the new project     祝新项目一切顺利
 if the issue can't be resolved promptly/quickly, a related ticket needs to be created for tracking   不能快速解決,需要建个ticket
 if any questions. otherwise, ur confirmation & sign-off would be much appreciated     若无疑问,烦请确认并签字审批
-available options will be listed here       可用选项将列于此
 the deployment must be blocked until remediation is completed       完成修复前,部署被阻塞
 hi there                       嗨,你好
 iterate through the list & collect their name              遍历列表并收集name
@@ -269,7 +264,7 @@ the column hasn't been added yet                这一列还没被加上
 get result using (Postman/a command)        方式状语/使用Postman获取结果
 raised concerns about       对sth提出顾虑
 Raw data goes through (data refinery) b4 feeding into AI model       数据精炼/原始数据经过数据精炼处理后,再输入AI模型
-proceed with (subsequent/follow-up/next) (step/action)/we will go from there   从这里继续往下推进,继续开展后续工作
+proceed with subsequent (step/action)/we will go from there   从这里继续往下推进,继续开展后续工作
 ur CR is almost out of time     CR快超时了
 I will (get back on the case) next week       下周会(重新处理此事)
 i think the Monday call is no needed if the agenda is just for data access     如果议程仅是讨论数据权限,那我认为周一会议没有必要开
@@ -282,7 +277,6 @@ the mistake will (expose our system to) security risks       使sb直面,遭受�
 plz share sample code, (or/Alternatively,) a curl would/should be fine too        或者,提供curl也可以
 regarding the API used to fetch data        关于用于获取数据的API
 setting this up to discuss sth     安排本次会议/建这个群,是为了...
-which will be replicated in prod env, (subject to) approval     受...约束,以...为前提/进行复制,须经批准
 mainly we want (to have) a clear understanding on the integration pattern       主要希望明确集成模式
 what's the services offered in the contract       合同内包含哪些服务
 will (get/have) a (head‑start/early advantage/good starting point)       将会占据先机,良好的起点
