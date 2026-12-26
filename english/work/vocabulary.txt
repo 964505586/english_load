@@ -1,0 +1,89 @@
+agenda                          议程
+adjust/adjustment               调整 v/n
+chance                          机会 n
+command                         命令 n
+algorithm                       算法 n
+decision/decide             决定 n/v
+such                这种
+ingest                 摄取 v
+fraud                 欺诈 n
+insert          插入 v
+adverse                         不利的 adj
+buddy                           伙伴 n
+data set                    数据集 n
+deny/denied                  否定 v
+disclose                  泄露,透漏v
+domain                 领域 n
+doubt                  疑问,疑惑 n
+exchange                 交换 v/n
+fail/failed/failure                             失败 v/n
+u (flatter) me                 奉承,吹捧 v
+generic             通用的 adj
+get rid of n                         摆脱sth
+gone                            消失
+inventory                   详细目录 n
+land            登陆 v
+learn/learned(learnt 英式)           学习 v
+life cycle                  生命周期
+lower(upper) case/capital                    小/大 写字母/资本,资金,大写字母 n
+medium                 中等的 adj
+nested                 嵌套的
+observation                         观察 n
+ordinary                普通的,平常的 adj
+prefix/suffix                           前/后 缀 n
+program                         程序,节目 n
+promotion                 晋升 n
+remediate/remediation                   补救,修复 v/补救,纠正 n
+rest                            余下的 n
+rich            丰富的 adj
+slightly                稍微,轻微地 adv
+stick/stuck/stuck                   卡住 v
+strange/strangely/strangeness                        奇怪的,陌生的 adj/奇怪地,奇怪的是 adv/奇怪,陌生感 n
+strategy                                        战略,策略 n
+strongly                            坚定地,强有力地,强烈地 adv
+touch v                     触动,感动
+trainee                                     实习生 n
+transparent                 透明的 adj
+unzip                 解压 v/压缩？？？？
+revisit             再访 v/n
+segmentation fault         段错误
+facial (expression)       /ˈfeɪʃ(ə)l/     面部的 adj/面部表情
+up      向上
+investigate/investigation       调查,调研 n
+strong justification        强有力的理由
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

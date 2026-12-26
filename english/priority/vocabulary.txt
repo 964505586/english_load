@@ -1,0 +1,250 @@
+
+technical stack     技术栈
+(limited) lifetime        (有限)有效期,一生 n
+shutdown        关机 n
+desktop         桌面 n
+modern/modernization              现代的 adj/n
+common used         常用
+portal          门户 n
+third-party     第三方
+cyber       网络的 adj
+move/movement                    移动,措施,转移 n/动作 n
+engineering     工程,工程学 n
+powerful            强大的,有影响力的 adj
+production-ready        可上线投产的 adj
+shortening      缩短,变短,缩写 v
+half        一半,二分之一 n
+routine (maintenance)           常规,惯例 n/常规维护,日常保养
+disk            磁盘 n
+confidence          自信,信心,信任 n
+shell company       空壳公司
+money mule          资金骡(洗钱中转人/中转企业)
+go public           上市,公开募股
+knowingly/unknowingly         不知情地,不知不觉地 adv
+contain            包含,遏制 v
+lead time           任务耗时,处理时长 n
+implement           落地,部署 n/实现 v
+language        专业术语 n
+round/can we ask Jack to perform the final round of check (on this)     一轮,一遍 n/我们可以请Jack做最后一轮检查吗
+comment     评估 v
+as of 2026/6/12     截至指定日期
+development         制定,完善,构建 n
+weekly          每周,每星期 adv
+value                           价值,价值观 n
+close down           收尾,完成 v
+datapoint           数据点 n
+re-platform         平台重构,系统迁移 n
+somewhat            稍微,有点 adv
+maintain                            保持,维持,维护 v
+role                角色,作用,职责 n
+presence        出席 n
+end-to-end          端对端的 adj/adv
+built-in                内置的 adj
+last            最后的,最近的 adj/持续 v
+subset              子集 n
+open(to do) item                   待处理事项 n
+draft           起草,草拟 v/草稿 n
+rolling restart     滚动重启 n
+(improving) context/contextual      /kənˈtekstʃuəl/     优化上下文/场景相关的,上下文的 adj
+disconnected            割裂的,零散的 adj
+session         课程场次,会议 n
+onboarding          接入,上线 v
+upcoming                即将来临的 adj
+usage-based billing model       按使用量的计费模式
+review              查阅 v
+during the maintenance window           维护窗口期间
+powered by          由...开发/运营/提供技术支持/提供动力/驱动
+flood       泛滥 n
+natural person              自然人 n
+data ingestion          数据接入,摄取 n
+(work) handover item/content/object            工作交接/交接项,内容,对象 n
+user base           用户群
+precaution             预防措施 n
+freeze/freezes/froze/frozen         卡死,冻结,无响应
+logical             合情合理的,合乎逻辑的 adj
+real-time/in real time                 实时的 adj/adv
+oversee                     统筹,监督 v
+take/took/taken
+programmatically                通过编程方式 adv
+miss                错过,想念 v
+standby             备用物 n
+queue               排队 v
+reverse                     相反的 adj
+range                       处于...之间 v
+familiar            熟悉的 adj
+saving              节约,节省 n/节约的,节省的 adj
+deliver                提供,交付 v
+existing                 现有的 adj
+outdated                过时的 adj
+succeed             成功 v
+in use      在使用中 adv
+count           计数 v
+collect     收集 v
+frequent/frequently(often)          经常地,频繁地 adj/adv
+multimodal model     多模态(模型)
+mix (a with b)             混合 v/n/把a和b混合
+by cob today        close of business   今日下班前
+regroup     复盘碰头,重新组合 v
+baseline/re-baseline        基线,基准 n/重新设定基线 v
+document/raise a ticket to document the backend workflow in confluence       记录,记载 v/在confluence记录backend的workflow
+over time       随着时间流逝
+const(construction)         建造,建筑,建筑材料 n
+actual loss (amount)        失去,损失 n/实际损失金额
+cash deposit machine-bulk/large       大额现金自助存款机
+devx        developer experience 开发者体验
+known as (live migrations)       被称为,叫作/在线迁移
+preview     预览 v
+at speed                高速度地 adv
+in public preview       公开预览阶段
+premium     高级的,增值的 adj
+directory       文件夹,目录 n
+ruleset        规则集 n
+administrator       管理人 n
+key area for changes        变更核心范围
+secure-by-design    安全设计优先的 adj
+platform improvement    平台优化
+step-by-step guide     分步指南
+tip     小技巧,最新提交(git专业术语: 分支末端最新提交节点)
+mini fund       小额理财基金
+(your) hours worked       你的工作时长
+refactor        重构 v/n
+in correct sort order       正确的排序顺序
+junk            抛弃,丢掉 v/垃圾 n
+uninstall/install                 卸载/安装,设置 v
+10%(percent) of n
+major               重大的,主要的,严重的 adj/专业 n/专攻 v
+new/newer/newest        新的 adj
+schedule/scheduled              安排,预定 v/计划,进度表 n/计划内的,预定的 adj
+cutover (plan)     切换(计划)
+(be careful with your) wording       措词,用词 v/n/注意你的措辞
+bucket      桶
+round‑trip      网络往返
+express/expression          明确的 adj/表达 v/n
+property        属性,财产 n
+audit/audited/auditable/inspect     审计 v,n/受审查的 adj/可审计的 adj
+disclose (to)/disclosure       透露,公开 v/n/透露给sb
+intercept/intercepted/interception       拦截 v/n
+independence/independent/independently/dependent      独立 n/adj/adv
+be (dependent) on/independence       依赖的,依靠的 adj/sth依赖.../独立
+challenge                       质问,质疑,挑战 v/n
+intelligent/actionable (intelligence) platform     聪明的,智能的 adj/智力,智能 n/可落地智能平台
+analyze/analytics                       分析 v/n
+exit properly       正常退出,正确关闭
+(harsh) complaint/complaints n          (激烈)抱怨
+fluctuation             波动 n
+abnormal                反常的 adj
+precondition            前置条件,前提状态 n
+transform               使转化 v
+regression              回归,后退,倒退 n
+feel free to v                请随意,尽管
+low level design        底层设计
+who can (help with) this?       处理,缓解,解决 v/谁能帮忙处理这个？
+pick (up)         挑选/接手,获取,恢复,继续 v
+self‑owned workable (backend)       自研,自有的 adj/可运行的 adj
+(investigate) playbook        业务操作手册 n/调查手册
+if any gaps
+agentic part        代理的 adj/智能代理模块
+(organizational) feed (into)     组织动态流/供给,输入到
+retesting           复测 n
+(dry) run         预跑,试运行/干的 adj
+factor (in)     因素,要素 n/将...计入,将...考虑进去 v
+leave/left/leaving (a comment)             留下评论/离开 v/假期 n
+hiccup     打嗝,临时小故障,突发小问题 n
+maker‑checker mechanism     编制复核机制
+4‑eyes checking     四眼复核,双人审核
+map/maps/mapped/mapping         地图,映射,分布图 n/映射 v
+control         控制 v/管控 n
+P0          最高优先级故障,任务(P0 > P1 > P2 > P3)
+when prompted       当提示的时候
+vector store        向量存储
+(request) payload         有效负载 n/请求负载,请求体
+with immediate effect           立即生效
+criminal (records)        犯法的,犯罪的 adj/罪犯 n/犯罪记录
+versioning rules            版本控制规则
+average running time        平均运行时长,执行时间
+mobile/on‑net verification        手机号核验/手机号在网状态核验
+team capability extension       团队能力扩展
+discount/discounting     打折,减价,折扣 v/n
+inspire/inspired/inspiration/expire        激励,鼓舞 v/受启发的,鼓舞的,能力卓越的 adj/灵感,启发 n/到期,失效 v
+gold/golden practice     金 n/金色的 adj/宝贵经验,干货方法
+in terms of (capabilities)        就...而言,在...方面/在能力层面
+playwright      /ˈpleɪraɪt/      ui自动化测试工具
+(build/bake) image (generation)       镜像,形象,印象,图像 n/构建镜像/镜像生成
+first of all        首先 adv
+(environment) variable            易变的,多变的 adj/可变性,可变因素 n/环境变量
+url/uri         https://nexus.com(/repository/download)
+suspect/suspected/suspicious         怀疑 v/有嫌疑的,涉嫌的,疑似的/可疑的 adj
+go live/go‑live                 上线 v/adj/n
+brainstorm      集体讨论,集思广益,头脑风暴 v
+understanding       善解人意 n
+in turn/service a calls b, which in turn queries DB     继而,依次,轮流,相继地 adv/服务a调b,b继而去查询db
+preload     预加载,预载 v
+chase/chased/chasing       跟进,催促 v
+developer usage acknowledgement         承认,感谢,应答回执 n/开发者使用承诺书
+instead     相反
+callback (url/endpoint)        回调 n/回调地址
+outsourcing determination       外包,外购 n/外包判定
+ready-to-use (utilities)      随时可用的 adj/开箱即用工具,立即可用工具集
+single (source of truth)      单一的,单个的 adj/唯一可信数据源(SSOT)
+a set of column/row(column) filter        一组列/行,列筛选器
+inbox/outbox        收件箱/发件箱
+correct/corrective (action)/correctly       纠错 v/纠正的,矫正的 adj/整改措施/正确地 adv
+(integration) pattern     模式,方式,样式 n/集成模式
+workshop/workplace/workstation      车间,工场,作坊 n/办公室,工厂/工作站 n
+rework/work overtime/final bit of work     返工 v,n/加班/收尾工作 n
+(kindly check the status of you) subscription     订阅 n/检查你的订阅状态
+(newly generated) artifact        工件 n/新生成的工件
+AI/model‑generated reasoning summary       模型生成推理摘要
+go/went/gone        /went/
+fright/frighted/frighting/frighten/frightened/frightening      使惊恐 v/惊骇,恐怖 n/使惊吓,使惊恐 v
+east/south/west/north       /iːst/ /saʊθ/ /west/ /nɔːrθ/        东,南,西,北
+later (stage/production access)     后续阶段/后续生产环境访问权限
+(Let's discuss this) offline      线下,会外 adv
+procurement team     /prəˈkjʊrmənt/      采购,购买 n/采购团队
+troubleshoot (the connectivity issue)/(perform) troubleshooting (is in progress)/debug             故障排查 n
+debug (the code/function/program)/troubleshoot      调试代码,函数,程序 v
+functionality/functional manager          功能,特性 n/职能经理
+trigger (timing)      触发(器) v,n/触发时机
+I'll schedule a (handshake session) with the backend team        对接会,初次沟通会,初步对齐会
+How do we (approach) the retriable error        处理,评估 v/该如何处理这错误
+examine/examining the root cause        核查,分析 v
+partition/partial/partially     分区 n/部分的 adj
+It seems u're (out of sync) with the latest update       不同步,不一致,错位 adj/你这边不同步,信息不一致
+search keyword          检索关键词
+take care of/that (yourself)    处理,接手,照顾 v
+associated guidance/the comment associated with the Agent       相关指引,配套说明
+(these security rules apply to all) staff‑facing applications     面向员工的应用/这些安全规则适用于所有面向员工的应用系统
+federated/federation identity (serves as a unified authentication mechanism across multiple sys)    联邦式的,联合的 n,adj/联合身份/联合身份充当跨多套系统的统一鉴权机制
+admin assessor access       评估员,评审员
+Ideally/In an ideal scenario        理想情况下
+playground/model garden        模型调试沙盒,试验台/模型广场,模型集市
+current transaction/transactional consistency       当前事务/事务一致性
+the wrapper code (standardizes requests to the LLM)      封装代码,包装层代码(统一对大模型的请求格式)
+(What's) further destination      更远地目标
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
